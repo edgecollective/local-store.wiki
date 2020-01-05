@@ -1,5 +1,11 @@
 Welcome to the local-store wiki!
 
+## csv export
+
+might try to implement this:
+https://www.npmjs.com/package/json2csv
+
+## references
 
 Use this as an example! 
 
